@@ -1,7 +1,74 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07152e"><meta name="description" content="Explore the fine art portfolio of Boopathi S.T., a creative fine arts student working across painting, drawing, printmaking and digital art."><title>ArtistVerse — Fine Art Portfolio | Boopathi S.T.</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body><div class="noise"></div><div class="scroll-progress"></div><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">B.</span><span>BOOPATHI <i>ST.</i></span></a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button><nav class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Paintings</a><a href="journey.html">Journey</a><a class="nav-contact" href="contact.html">Contact <span>↗</span></a></nav></header>
-<main><section class="hero section-wrap"><div class="hero-copy"><p class="eyebrow"><span class="eyebrow-line"></span> FINE ART · PAINTING · PRINTMAKING</p><h1>Art is where<br><em>imagination</em><br>takes form.</h1><p class="hero-lead">Hello, I'm <strong>Boopathi S.T.</strong> — a creative fine arts student exploring stories, textures and ideas through traditional and contemporary art.</p><div class="hero-actions"><a class="btn btn-primary" href="gallery.html">Explore paintings <span>↗</span></a><a class="text-link" href="about.html">Discover my story <span>→</span></a></div><div class="hero-note"><span class="pulse-dot"></span> BFA · Government College of Fine Arts, Chennai</div></div><div class="hero-visual"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-image-frame tilt-card"><img src="assets/images/profile-boopathi.jpeg" alt="Portrait of Boopathi S.T." fetchpriority="high"><div class="image-tag">THE ARTIST <span>✳</span></div></div><div class="floating-note note-top">CREATIVE<br>BY NATURE</div><div class="floating-note note-bottom">CHENNAI, INDIA<br><b>13° 04' N</b></div><span class="hero-spark spark-one">✳</span><span class="hero-spark spark-two">✦</span></div></section>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07152e">
+<meta name="description" content="Boopathi S.T. — Fine artist exploring painting, drawing, printmaking and digital art.">
+<title>Boopathi S.T. | Artist Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+:root{scroll-padding-top:90px}.site-header{position:sticky;top:0}.nav-links a{white-space:nowrap}
+.section-anchor{scroll-margin-top:100px}.about-panel{padding:90px 0;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about-panel h2,.journey-panel h2{font:500 clamp(36px,5vw,58px)/1.15 var(--serif);margin:0 0 22px}
+.about-panel p:not(.eyebrow),.journey-panel p:not(.eyebrow){color:var(--muted);font-size:14px;line-height:1.95}
+.skills-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.skills-chips span{border:1px solid #496b9b;background:#10284b;padding:10px 13px;font-size:10px;color:#d9e7ff;letter-spacing:.4px;border-radius:3px;box-shadow:0 7px 18px #0002;transition:.25s}.skills-chips span:hover{transform:translateY(-4px);border-color:var(--cyan);box-shadow:0 10px 25px #5d9fff25}
+.education-mini{margin-top:28px;padding:22px;border-left:2px solid var(--cyan);background:#10284b88}.education-mini b{display:block;font-size:13px}.education-mini span{display:block;color:var(--muted);font-size:11px;margin-top:8px;line-height:1.7}
+.journey-panel{padding:90px 0;display:grid;grid-template-columns:.7fr 1.3fr;gap:65px;border-top:1px solid var(--line)}
+.journey-item{padding:0 0 25px 25px;border-left:1px solid #5479ad;position:relative}.journey-item:before{content:"";position:absolute;left:-5px;top:5px;width:9px;height:9px;background:var(--cyan);border-radius:50%;box-shadow:0 0 15px var(--cyan)}.journey-item small{color:var(--cyan);letter-spacing:2px;font-size:9px}.journey-item h3{font:25px var(--serif);margin:8px 0}.journey-item p{margin:0}
+.work-grid{grid-template-columns:repeat(2,1fr);max-width:850px}.work-card{height:390px}.work-card img{object-fit:cover}
+.contact-details{display:flex;flex-wrap:wrap;gap:20px;margin-top:24px}.contact-details a{font-size:12px;color:var(--cyan);border-bottom:1px solid #557cae;padding-bottom:7px}
+@media(max-width:800px){.about-panel,.journey-panel{grid-template-columns:1fr;gap:35px}.work-grid{grid-template-columns:1fr}.work-card{height:360px}}
+</style>
+</head>
+<body>
+<div class="noise"></div><div class="scroll-progress"></div>
+<header class="site-header">
+<a class="brand" href="#home"><span class="brand-mark">B.</span><span>BOOPATHI <i>ST.</i></span></a>
+<button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<nav class="nav-links" aria-label="Main navigation">
+<a href="#home" class="active">Home</a><a href="#about">About</a><a href="#works">Works</a><a href="#journey">Journey</a><a class="nav-contact" href="#contact">Contact <span>↗</span></a>
+</nav></header>
+<main>
+<section class="hero section-wrap section-anchor" id="home">
+<div class="hero-copy"><p class="eyebrow"><span class="eyebrow-line"></span> FINE ART · PAINTING · PRINTMAKING</p>
+<h1>Art is where<br><em>imagination</em><br>takes form.</h1>
+<p class="hero-lead">Hello, I'm <strong>Boopathi S.T.</strong> — a fine arts student who turns ideas, observations and emotions into visual stories through traditional and contemporary art.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#works">Explore my work <span>↘</span></a><a class="text-link" href="#about">Discover my story <span>→</span></a></div>
+<div class="hero-note"><span class="pulse-dot"></span> BFA · Government College of Fine Arts, Chennai</div></div>
+<div class="hero-visual"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+<div class="hero-image-frame tilt-card"><img src="assets/images/profile-boopathi.jpeg" alt="Portrait of Boopathi S.T." fetchpriority="high"><div class="image-tag">THE ARTIST <span>✳</span></div></div>
+<div class="floating-note note-top">CREATIVE<br>BY NATURE</div><div class="floating-note note-bottom">CHENNAI, INDIA<br><b>FINE ARTS</b></div><span class="hero-spark spark-one">✳</span><span class="hero-spark spark-two">✦</span></div>
+</section>
 <section class="intro-strip"><div><span>01 /</span> VISUAL STORYTELLING</div><div><span>02 /</span> EXPERIMENTAL PROCESS</div><div><span>03 /</span> CREATIVE EXPLORATION</div></section>
-<section class="section-wrap featured-section"><div class="section-heading"><div><p class="eyebrow">A FEW SELECTED WORKS</p><h2>Made with <em>curiosity.</em></h2></div><a class="text-link" href="gallery.html">View all paintings <span>↗</span></a></div><div class="featured-grid"><a class="featured-card tilt-card reveal" href="gallery.html"><img src="assets/images/WhatsApp%20Image%202026-12-28%20at%2020.01.32%20(1).jpeg" alt="Selected artwork 1" loading="lazy"><span class="featured-index">01</span><span class="featured-caption">Original artwork <b>↗</b></span></a><a class="featured-card tilt-card reveal" href="gallery.html"><img src="assets/images/WhatsApp%20Image%202026-12-28%20at%2020.01.32%20(2).jpeg" alt="Selected artwork 2" loading="lazy"><span class="featured-index">02</span><span class="featured-caption">Original artwork <b>↗</b></span></a><a class="featured-card tilt-card reveal" href="gallery.html"><img src="assets/images/WhatsApp%20Image%202026-12-28%20at%2020.01.32%20(3).jpeg" alt="Selected artwork 3" loading="lazy"><span class="featured-index">03</span><span class="featured-caption">Original artwork <b>↗</b></span></a></div></section>
+<section class="section-wrap featured-section section-anchor" id="works">
+<div class="section-heading"><div><p class="eyebrow">A SMALL SELECTION</p><h2>Selected <em>artworks.</em></h2></div><span class="text-link">Two original works · 2026</span></div>
+<div class="featured-grid work-grid">
+<div class="featured-card work-card tilt-card reveal"><img src="assets/images/painting-traditional.jpeg" alt="Traditional painting by Boopathi" loading="lazy"><span class="featured-index">01</span><span class="featured-caption">Traditional artwork <b>✳</b></span></div>
+<div class="featured-card work-card tilt-card reveal"><img src="assets/images/painting-watercolor.jpeg" alt="Watercolor artwork by Boopathi" loading="lazy"><span class="featured-index">02</span><span class="featured-caption">Watercolor study <b>✳</b></span></div>
+</div></section>
 <section class="quote-band"><span class="quote-mark">“</span><p>Every blank surface is an invitation<br>to <em>create something meaningful.</em></p><span class="quote-credit">— BOOPATHI S.T.</span></section>
-<section class="section-wrap home-about"><div class="home-about-copy"><p class="eyebrow">BEHIND THE ART</p><h2>Learning, creating<br>and <em>evolving.</em></h2><p>From sketching and painting to printmaking and 3D exploration, my creative journey is shaped by experimentation and a love for visual expression.</p><a class="btn btn-outline" href="journey.html">Explore my journey <span>↗</span></a></div><div class="about-stat-grid"><div class="stat-card"><strong> BFA </strong><span>Fine Arts</span></div><div class="stat-card"><strong>2024</strong><span>Gallery exhibition</span></div><div class="stat-card wide"><strong>Many ways to create.</strong><span>Drawing · Painting · Printmaking · Digital</span></div></div></section>
-<section class="contact-band"><div><p class="eyebrow">HAVE A PROJECT OR AN IDEA?</p><h2>Let's create<br><em>something together.</em></h2></div><a class="round-arrow" href="contact.html" aria-label="Contact Boopathi">↗</a></section></main><footer class="footer"><a class="brand" href="index.html"><span class="brand-mark">B.</span><span>BOOPATHI <i>ST.</i></span></a><p>Art is a journey of seeing, feeling and creating.</p><span>© 2026 Boopathi S.T. · Chennai, India</span></footer><div class="cursor-glow"></div><script src="js/main.js"></script></body></html>
+<section class="section-wrap about-panel section-anchor" id="about">
+<div class="about-copy"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious mind.<br><em>Creative hands.</em></h2>
+<p>I am a creative fine arts student specializing in painting, drawing and printmaking. I enjoy bringing sketchbook ideas to life through physical and digital tools, blending classic art techniques with contemporary design.</p>
+<p>My practice moves across different materials and processes — from a quick pencil sketch to layered paintings, print experiments and 3D exploration.</p>
+<div class="education-mini"><b>Bachelor of Fine Arts (BFA)</b><span>Government College of Fine Arts, Chennai<br>The Tamil Nadu Dr. J. Jayalalithaa Music and Fine Arts University<br>2022 – 2026 · In progress</span></div></div>
+<div><p class="eyebrow">TOOLS & TECHNIQUES</p><h2>Things I love <em>creating with.</em></h2>
+<div class="skills-chips"><span>Sketching & Drawing</span><span>Watercolor</span><span>Acrylic Painting</span><span>Oil Painting</span><span>Blender 3D</span><span>Digital Drawing</span><span>Polymer Printmaking</span><span>Lithography</span><span>Etching</span><span>Wood Carving</span><span>Dry Point</span></div>
+</div></section>
+<section class="section-wrap journey-panel section-anchor" id="journey">
+<div><p class="eyebrow">THE CREATIVE PATH</p><h2>Always learning,<br><em>always making.</em></h2><p>Each experience adds a new layer to the way I see and create art.</p></div>
+<div><div class="journey-item"><small>2022 — 2026 · EDUCATION</small><h3>Bachelor of Fine Arts</h3><p>Developing a foundation in visual arts, materials, techniques and creative expression at the Government College of Fine Arts, Chennai.</p></div>
+<div class="journey-item"><small>2024 · EXHIBITION</small><h3>Vennba Art Gallery</h3><p>Participated in an art exhibition in Chennai, sharing creative work with an audience.</p></div>
+<div class="journey-item"><small>ONGOING · PRACTICE</small><h3>Exploring new mediums</h3><p>Continuing to experiment with painting, printmaking, digital drawing and 3D modeling.</p></div></div>
+</section>
+<section class="contact-band section-anchor" id="contact"><div><p class="eyebrow">LET'S CONNECT</p><h2>Have an idea?<br><em>Let's talk art.</em></h2><div class="contact-details"><a href="mailto:boopathisambantham@gmail.com">boopathisambantham@gmail.com</a><a href="tel:+919092780122">+91 90927 80122</a></div></div><a class="round-arrow" href="mailto:boopathisambantham@gmail.com" aria-label="Email Boopathi">↗</a></section>
+</main>
+<footer class="footer"><a class="brand" href="#home"><span class="brand-mark">B.</span><span>BOOPATHI <i>ST.</i></span></a><p>Art is a journey of seeing, feeling and creating.</p><span>© 2026 Boopathi S.T. · Chennai, India</span></footer>
+<div class="cursor-glow"></div><script src="js/main.js"></script>
+<script>
+document.querySelectorAll('.nav-links a').forEach(link=>link.addEventListener('click',()=>{document.querySelector('.nav-links')?.classList.remove('open');document.querySelector('.menu-toggle')?.setAttribute('aria-expanded','false');document.querySelector('.menu-toggle').textContent='☰'}));
+const sections=[...document.querySelectorAll('main section[id]')];const navLinks=[...document.querySelectorAll('.nav-links a')];const navObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id))}}),{rootMargin:'-35% 0px -55% 0px'});sections.forEach(section=>navObserver.observe(section));
+</script>
+</body></html>
